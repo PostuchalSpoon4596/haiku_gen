@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор Хокку Без Цензуры</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Noto+Serif+JP:wght@900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Background Slideshow -->
+    <div class="slideshow" id="slideshow"></div>
+
+    <!-- Audio -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Koto_performance.ogg" type="audio/ogg">
+    </audio>
+
+    <div class="container">
+        <h1>Случайное Хокку</h1>
+        <div class="haiku-card">
+            <p id="line1" class="haiku-line">Нажми на кнопку</p>
+            <p id="line2" class="haiku-line">Чтобы познать суть вещей</p>
+            <p id="line3" class="haiku-line">И посмеяться</p>
+            <p id="signature" class="signature hidden"></p>
+        </div>
+        <button id="generate-btn">Сгенерировать</button>
+        <p class="easter-egg">Сделано с любовью к пластелинцам &lt;3</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
